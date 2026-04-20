@@ -8,6 +8,7 @@ As souls players the door will have to give the aura of a boss fight, has to be 
 The end users will want the door to have clean animations and visuals that imply things like the size and age of the room like say vines growing, thick wood or iron. 
 The door will have to be dark to fit the theme of a soulslike, it will have to be bigger than other doors, the animation will have to be slower to help portray weight and time of the door being closed for so long. 
 **Requirements and specifications**
+
 The door
 * Big and heavy
 * Iron ring door handles
