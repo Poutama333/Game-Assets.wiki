@@ -14,11 +14,15 @@ The door
 * Iron ring door handles
 * Arch at the top of the door
 * Slow opening and closing animation
+
 Decorations
+
 * Vines
 * Dark colour 
 * Iron edges and hinges
+
 Outside
+
 * part of the brick wall the door is connected to
 * more vines
 * cracks in the bricks
