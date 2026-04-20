@@ -26,13 +26,17 @@ Outside
 **Implications**
 
 Aesthetics
+
 * Aesthetics is about making the asset look good I will make my door model look good by having the iron and wood colours blend in. 
 
 Functionality
+
 * Functionality is about making sure the sure the asset works I will achieve this by making sure the door animations will need to look clean and the rigging has to be done.
 
 Usability
-*Usability is about end user interpretation and understanding, to make my door usable, It will have to stand out and look clean so the end user understands what the door is for.
+
+* Usability is about end user interpretation and understanding, to make my door usable, It will have to stand out and look clean so the end user understands what the door is for.
 
 Intellectual property
-*Intellectual property is about making sure you aren't using others work without permission, I will have to make my door myself to make sure it isn't made by someone else.
+
+* Intellectual property is about making sure you aren't using others work without permission, I will have to make my door myself to make sure it isn't made by someone else.
